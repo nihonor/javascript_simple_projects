@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body.active{
+            background-color: black;
+            color:white;
+            transition: 0.3;
+        }
+        body.inactive{
+            background-color:white;
+            color: black;
+        }
+        #button{
+            border: none;
+            background:none;
+            
+        }
+        .buttonEl{
+            color:white;
+        }
+        #button:focus{
+            color:white;
+
+        }
+        #button:active{
+            color:blue;
+        }
+        
+        
+    </style>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</head>
+<body id="me">
+    <input type="tel" pattern="[0-9]{3}-[0-9]{3}" required id="num" onmouseover="this.style.background='red'" onmouseout="this.style.background='white'" onfocus="this.style.color='yellow'" >
+    <input type="submit">
+    <p id="par">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis quaerat
+        3, nobis aperiam unde hic, enim facilis eius sint labore dolorem
+         consequuntur eos. In, ab. Tempora provident quis possimus neque
+          voluptates, ad autem ex non laborum eum reprehenderit alias 
+          corrupti totam sit, veniam illo fugit molestias natus quas ratione nisi
+           minima dolor. Consequatur eos aperiam atque illum nobis! Reprehenderit ex 
+           enim necessitatibus illo laboriosam omnis libero deleniti, obcaecati non 
+           quibusdam tempora voluptate dolor molestiae facere nobis suscipit quidem 
+           vero molestias dolores neque eum dolorum fugiat? Possimus iusto, blanditiis
+            ut maxime quis nam eius magnam quo? Assumenda quo, ipsam numquam architecto
+             minus blanditiis! Nemo ex exercitationem natus praesentium quisquam deserunt,
+              iste repellat nostrum libero mollitia neque totam voluptas hic ipsum est
+               molestiae laboriosam necessitatibus, aliquid illum. Similique assumenda
+                vero maxime quasi perferendis vitae eos laboriosam facilis tenetur nisi
+                 quos aliquam soluta minus rem odio, eaque voluptas saepe tempora nulla,
+                  eius expedita! Autem, id laborum quasi rerum ducimus quam accusantium 
+                  porro dolores vitae illo perferendis possimus dicta. Dignissimos officia 
+                  velit alias laudantium, cupiditate animi minus odio quia facere provident
+                   assumenda omnis similique nesciunt earum doloribus vero fugiat accusantium 
+        voluptatibus excepturi atque magni unde aliquid enim? Architecto dignissimos unde, in veniam perferendis ad vero.
+    </p>
+    <button id="button">
+        <ion-icon name="moon-outline"></ion-icon>
+    </button>
+    <script src="togglr.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+       
+function animate(){
+    let num=document.getElementById("target");
+   /* const colors=["red","green","yello","blue"];
+    let colorIndex=0;
+    function changeColor(){
+        num.style.color=colors[colorIndex]
+        colorIndex=(colorIndex+1)%colors.length
+    }
+    setInterval(changeColor,500)*/
+    let text=num.textContent
+        setInterval(()=>{
+
+            text=text[text.length-1]+text.substring(0,text.length-1)
+            num.textContent=text;
+        },100);
+    }
+    function game(){
+        let z=['me','you']
+        let cont=document.getElementById("mine");
+        let currentWord=z[0]
+       // let repl=mine.textContent;
+       let intervalId;
+        intervalId=setInterval(()=>{
+            currentWord=z[(z.indexOf(currentWord)+1)%z.length]
+            mine.textContent=currentWord;
+        },150)
+
+        let btn=document.getElementById("btn")
+        btn.addEventListener('click',()=>{
+            clearInterval(intervalId)
+        })
+    }
+    </script>
+    <style>
+        #target{
+            font-size: 50px;
+            color:rebeccapurple;
+            animation:colorChange 2s ease-in-out infinite;
+        }
+        @keyframes colorChange{
+            0%{color:red;}
+            25%{color:burlywood}
+            50%{color:#04046c;}
+            75%{color:blueviolet;}
+            100%{color:rgb(9, 169, 161);}
+            
+        }
+    </style>
+</head>
+<body onload="animate()">
+    <pre id="target"> w3schools</pre>
+    <p id="mine"></p>
+    <button onclick="game()">click</button>
+    <button  id="btn">stop</button>
+</body>
+</html>
